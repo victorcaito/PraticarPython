@@ -1,7 +1,7 @@
 
 # ! Agrupar valores (tupla sem alterar)
 
-def contador(*num):
+def contador(* num):
     for valor in num:
         print(f'{valor} ', end='')
     print('FIM')
@@ -24,5 +24,5 @@ def dobra(lista):
         posicao += 1
 
 valores = [3, 5, 7, 8, 5, 0, 1, 4, 2]
-dobra(f'os valores dobrados são: {valores}')
-print(valores)
+dobra(valores)
+print(f'os valores dobrados são: {valores}')
