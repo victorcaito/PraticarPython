@@ -36,6 +36,7 @@ listaNumeros = [random.randint(0, 9999) for _ in range(20)]
 numerosSorteados = random.sample(listaNumeros, k=5)
 
 numerosPares, resultadoSoma = somarPares(numerosSorteados)
+# Separa os pares sorteados e calcula a soma deles.
 
 print('Números da lista:', listaNumeros)
 print('5 números sorteados:', numerosSorteados)
