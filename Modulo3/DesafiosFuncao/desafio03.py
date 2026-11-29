@@ -1,11 +1,17 @@
+# Definir os valores para inicio, fim e o passo  
+
+from time import sleep
+
 def contador(inicio, fim, passo):
     print(f'Contagem de {inicio} até {fim} de {passo} em {passo} é')
+    sleep(2.5)
 
     if inicio < fim:
         # contagem crescente: inicio menor que fim
         contagem = inicio
         while contagem <= fim:
-            print(f'{contagem}', end=' ')
+            print(f'{contagem}', end=' ', flush=True)
+            sleep(0.5)
             contagem += passo
             # como está indo do MENOR para o MAIOR então é mais
         print('FIM')
@@ -14,7 +20,8 @@ def contador(inicio, fim, passo):
         # contagem decrescente: inicio maior ou igual ao fim
         contagem = inicio
         while contagem >= fim:
-            print(f'{contagem}', end=' ')
+            print(f'{contagem}', end=' ', flush=True)
+            sleep(0.5)
             contagem -= passo
             # como está indo do MAIOR para o MENOR é menos
         print('FIM')
