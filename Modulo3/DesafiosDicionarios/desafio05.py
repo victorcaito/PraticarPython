@@ -53,7 +53,7 @@ while True:
     resposta = input('Deseja continuar? [S ou N]: ').upper()[0]
 
     while resposta != 'S' and resposta != 'N':
-        resposta = input('Insira apenas as letras S ou N: ').upper()[0]
+        resposta = input('Insira apenas as letras S ou N: ').upper()[0] # primeira letra da resposta do usuário
         # confirmação
 
     if resposta == 'N':
