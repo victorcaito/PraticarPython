@@ -7,7 +7,7 @@ soma(3, 1)
 soma(8, 2)
 soma(5, 4)
 
-# outra alternativa
+# TODO // outra alternativa -----------------------------
 print()
 
 def menos(y, z):

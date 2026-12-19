@@ -11,7 +11,7 @@ for contador in range(3):
     # brasil é uma lista, por isso que append funcionou
 print(brasil)
 
-# ou
+# TODO // outra maneira -----------------------
 
 for cada_estado in brasil:
     print(cada_estado)

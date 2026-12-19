@@ -15,7 +15,7 @@ contador(3, 1, 5)
 contador(9, 5, 4, 2)
 contador(0, 1)
 
-# ! Em listas (pode alterar)
+# ! Em listas (pode alterar) ---------------------
 
 def dobra(lista):
     posicao = 0

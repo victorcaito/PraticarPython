@@ -11,7 +11,9 @@ print('victor')
 linha()
 
 print()
-# ou
+
+# TODO // outra maneira ------------------------------
+
 print()
 
 def titulo(txt):
