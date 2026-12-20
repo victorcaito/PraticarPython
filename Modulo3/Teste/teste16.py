@@ -32,4 +32,14 @@ print(f'O resultado da subtração é {subtrair_retorno(9)}')
 
 print()
 
+# TODO // Ou seja -------------------------------------------------
 
+def somar(a=0, b=0, c=0):
+    total = a + b + c
+    return total
+
+valor1 = somar(10, 5, 2)
+valor2 = somar(8, 4)
+valor3 = somar(10)
+print(f'Os resultados foram {valor1}, {valor2} e {valor3}', end=' \n ')
+# colocar o valor da função dentro de um print agora fica mais fácil, pois a função retorna o valor da soma e podemos utilizar esse valor dentro do print
