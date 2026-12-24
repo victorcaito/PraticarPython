@@ -1,3 +1,5 @@
+# 
+
 def fatorial(numero, show=False):
 # o show é um parametro opcional que por padrão é False
 # mas se for passado como True, ele vai mostrar o processo de cálculo do fatorial

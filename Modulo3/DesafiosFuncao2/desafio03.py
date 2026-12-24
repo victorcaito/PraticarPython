@@ -1,3 +1,5 @@
+# Programa que mostra dados e se não tiver mostra dados pré colocados 
+
 def ficha(nome='<Desconhecido>', gols=0):
 # parametros opcionais, caso não tiver valor inserido
     print (f'O jogador {nome}, fez {gols} gol(s) na partida.')
