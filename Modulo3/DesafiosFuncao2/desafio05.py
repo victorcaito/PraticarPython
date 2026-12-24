@@ -7,11 +7,13 @@
 # docstrings
 
 diarioNotas = {}
-notas = []
+
 def Notas(texto):
-    contagem = 0
+    notas = []
+    media = 0
     quantidade = 0
     soma = 0
+    situacao = 0
     while True:
         notaAluno = str(input(texto))
         pontos = notaAluno
@@ -19,21 +21,29 @@ def Notas(texto):
             numero = int(pontos)
             soma += numero
             notas.append(numero)  
+            quantidade = len(notas)
+            media = soma / quantidade  
+            if media >= 7:
+                situacao = 'Sala aprovada!'
+            elif media >= 5:
+                situacao = 'Sala de recuperação!'
+            else:
+                situacao = 'Sala reprovada!'
+            diarioNotas['media'] = media
+            diarioNotas['quantidade'] = quantidade
+            diarioNotas['total'] = soma
+            diarioNotas['maior'] = {max(notas)}
+            diarioNotas['menor'] = {min(notas)}
+            diarioNotas['situação'] = situacao
 
         resposta = str(input('Quer adicionar mais? [S ou N]')).upper()
         if resposta == 'S':
             continue
         else:
-            print(f'A soma das notas foi de: {soma} ')
-            print()
-            print(f'A maior nota insirida foi {max(notas)}')
-            print()
-            print(f'A menor pontuação foi de: {min(notas)}')
-            print()
             break
 
-    return numero
+    return diarioNotas
 
 notaAluno = Notas('Insira a nota do aluno: ')
-print(f'A última nota digitada foi de: {notaAluno}')
+print(notaAluno)
 print()
