@@ -1,3 +1,5 @@
+# Tabela de dados de jogadas e gols
+
 jogadores = {}
 nomes = []
 total = []
